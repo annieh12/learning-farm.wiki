@@ -1,1 +1,1 @@
-Welcome to the my-xmind wiki!
+Welcome to the my wiki!
